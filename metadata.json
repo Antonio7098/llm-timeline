@@ -1,0 +1,5 @@
+{
+  "name": "LLM Evolution Timeline",
+  "description": "An interactive research dashboard tracing the evolution of Large Language Models from 2017 to 2025, featuring detailed data cards, correlation matrices, and performance visualizations.",
+  "requestFramePermissions": []
+}
